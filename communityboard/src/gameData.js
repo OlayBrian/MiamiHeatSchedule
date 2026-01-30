@@ -7,7 +7,7 @@ const games = [
     time: "8:00 PM",
     location: "Kaseya Center",
     infolink: "https://www.nba.com/heat/gamedayhub?gameID=0022500692",
-    image: null
+    image: "https://cdn.nba.com/logos/nba/1610612741/primary/L/logo.svg"
   },
   {
     id: 2,
@@ -16,7 +16,7 @@ const games = [
     time: "6:00 PM",
     location: "Kaseya Center",
     infolink: "https://www.nba.com/heat/gamedayhub?gameID=0022500705",
-    image: null
+    image: "https://cdn.nba.com/logos/nba/1610612741/primary/L/logo.svg"
   },
   {
     id: 3,
@@ -25,7 +25,7 @@ const games = [
     time: "7:30 PM",
     location: "Kaseya Center",
     infolink: "https://www.nba.com/heat/gamedayhub?gameID=0022500720",
-    image: null
+    image: "https://cdn.nba.com/logos/nba/1610612737/primary/L/logo.svg"
   },
   {
     id: 4,
@@ -34,7 +34,7 @@ const games = [
     time: "7:30 PM",
     location: "TD Garden",
     infolink: "https://www.nba.com/heat/gamedayhub?gameID=0022500741",
-    image: null
+    image: "https://cdn.nba.com/logos/nba/1610612738/primary/L/logo.svg"
   },
   {
     id: 5,
@@ -43,7 +43,7 @@ const games = [
     time: "2:00 PM",
     location: "Capital One Arena",
     infolink: "https://www.nba.com/heat/gamedayhub?gameID=0022500758",
-    image: null
+    image: "https://cdn.nba.com/logos/nba/1610612764/primary/L/logo.svg"
   },
   {
     id: 6,
@@ -52,7 +52,7 @@ const games = [
     time: "7:30 PM",
     location: "Kaseya Center",
     infolink: "https://www.nba.com/heat/gamedayhub?gameID=0022500763",
-    image: null
+    image: "https://cdn.nba.com/logos/nba/1610612762/primary/L/logo.svg"
   },
   {
     id: 7,
@@ -61,7 +61,7 @@ const games = [
     time: "7:00 PM",
     location: "Smoothie King Center",
     infolink: "https://www.nba.com/heat/gamedayhub?gameID=0022500784",
-    image: null
+    image: "https://cdn.nba.com/logos/nba/1610612740/primary/L/logo.svg"
   },
   {
     id: 8,
@@ -70,7 +70,7 @@ const games = [
     time: "7:30 PM",
     location: "State Farm Arena",
     infolink: "https://www.nba.com/heat/gamedayhub?gameID=0022500805",
-    image: null
+    image: "https://cdn.nba.com/logos/nba/1610612737/primary/L/logo.svg"
   },
   {
     id: 9,
@@ -79,7 +79,7 @@ const games = [
     time: "8:00 PM",
     location: "Kaseya Center",
     infolink: "https://www.nba.com/heat/gamedayhub?gameID=0022500813",
-    image: null
+    image: "https://cdn.nba.com/logos/nba/1610612763/primary/L/logo.svg"
   },
   {
     id: 10,
@@ -88,7 +88,7 @@ const games = [
     time: "7:00 PM",
     location: "Fiserv Forum",
     infolink: "https://www.nba.com/heat/gamedayhub?gameID=0022500837",
-    image: null
+    image: "https://cdn.nba.com/logos/nba/1610612749/primary/L/logo.svg"
   }
 ];
 

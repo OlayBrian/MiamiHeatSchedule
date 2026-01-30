@@ -8,14 +8,11 @@ const GameCard = ({opponent, date, time, location, infolink, image}) => {
                     />
             </div>
             <div className = 'card-content'>
-                <h3>vs. {opponent}</h3>
-                <p className="game-info"><strong>{date}</strong> at {time}</p>
-                <p className="game-location">{location}</p>
+                <h3>Miami Heat vs. {opponent}</h3>
+                <p className="game-info"><strong>{date}</strong> at <strong>{time}</strong> - <strong>{location}</strong></p>
+                {/*<p className="game-location">{location}</p> */}
                 <a
-                    href = {infolink}
-                    target = '_blank'
-                    rel = 'noopener noreferrer'
-                >
+                    href = {infolink} target = '_blank' rel = 'noopener noreferrer'>
                     <button>Learn More</button>
                     
                 </a>

@@ -1,3 +1,7 @@
+.Heading {
+  text-align: center;
+}
+
 /* Container: Keeps them in a row */
 .card-container {
   display: flex;
@@ -20,10 +24,9 @@
   min-width: 150px; /* Prevents them from getting too squished on small screens */
 }
 
-/* Make the image fit perfectly */
 .card-image img {
   width: 100%;
-  height: 100px;    /* Shorter height for smaller cards */
+  height: 150px;    
   object-fit: cover;
 }
 
@@ -31,7 +34,14 @@
 .card-content {
   padding: 10px;
 }
+.card-content a {
+  display: flex;
+  justify-content: center; /* Centers the button inside the link */
+  width: 100%;             /* forces the link to span the full width */
+  margin-top: 10px;
+  text-decoration: none;
 
+}
 .card-content h3 {
   font-size: 0.9rem; /* Smaller header */
   margin: 5px 0;
@@ -44,9 +54,13 @@
 
 /* Make the button smaller */
 .game-card button {
-  padding: 5px 10px;
+  padding: 10px 20px;
   font-size: 0.7rem;
   margin-top: 5px;
   cursor: pointer;
   background-color: #02B7DD;
+  border: none;
+  border-radius: 4px;
+  width: 100%;
+  height: 100%;
 } 

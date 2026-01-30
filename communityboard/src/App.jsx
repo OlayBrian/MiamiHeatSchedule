@@ -8,7 +8,7 @@ const App = () => {
   console.log("My Data:", games);
   return (
     <div className="App">
-      <h1>Miami Heat Schedule</h1>
+      <h1 className = 'Heading'>Miami Heat Schedule</h1>
       
       <div className="card-container">
         {games.map((game) => (
