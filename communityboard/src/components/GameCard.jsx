@@ -1,26 +1,22 @@
-const GameCard = ({opponent, date, time, location, ticketLink, image}) => {
+const GameCard = ({opponent, date, time, location, infolink, image}) => {
     return(
         <article className = 'game-card'>
             <div className = 'card-image'>
                 <img
-                    src = {image || 'proj1-BrianRibeiro2021/communityboard/src/components/gamelist.jsx'}
+                    src = {image || 'https://placehold.co/600x400?text=Heat+vs+Opponent'}
                     alt = {'Miami heat vs ${opponent}'}
                     />
             </div>
             <div className = 'card-content'>
                 <h3>vs. {opponent}</h3>
-                <p className = 'game-info'>
-                    <strong> {date}</strong> at {time}
-                </p>
-                <p className = 'game-location'> {location}</p>
-
+                <p className="game-info"><strong>{date}</strong> at {time}</p>
+                <p className="game-location">{location}</p>
                 <a
-                    href = {ticketLink}
+                    href = {infolink}
                     target = '_blank'
                     rel = 'noopener noreferrer'
-                    className = 'ticket-button'
                 >
-                    Buy tickets
+                    <button>Learn More</button>
                     
                 </a>
             </div> 

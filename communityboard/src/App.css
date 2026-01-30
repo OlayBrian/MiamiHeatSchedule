@@ -1,14 +1,52 @@
-/* src/App.css */
-.App {
-  text-align: center; /* Keeps the title centered */
-  min-height: 100vh;
-  padding: 20px;
-}
-
+/* Container: Keeps them in a row */
 .card-container {
   display: flex;
-  flex-wrap: wrap; /* Allows cards to wrap to new lines */
-  justify-content: center; /* Centers the grid of cards */
-  gap: 20px; /* Space between cards */
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;        
   padding: 20px;
+  max-width: 3000px; 
+  margin: 0 auto;
 }
+
+/* The Card itself */
+.game-card {
+  width: 18%;       /* 18% * 5 cards = 90%, leaving space for gaps */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #F27DFD;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  overflow: hidden; /* Keeps the image inside the corners */
+  min-width: 150px; /* Prevents them from getting too squished on small screens */
+}
+
+/* Make the image fit perfectly */
+.card-image img {
+  width: 100%;
+  height: 100px;    /* Shorter height for smaller cards */
+  object-fit: cover;
+}
+
+/* Shrink the text to match the small card */
+.card-content {
+  padding: 10px;
+}
+
+.card-content h3 {
+  font-size: 0.9rem; /* Smaller header */
+  margin: 5px 0;
+}
+
+.game-info, .game-location {
+  font-size: 0.75rem; /* Smaller text */
+  margin: 3px 0;
+}
+
+/* Make the button smaller */
+.game-card button {
+  padding: 5px 10px;
+  font-size: 0.7rem;
+  margin-top: 5px;
+  cursor: pointer;
+  background-color: #02B7DD;
+} 

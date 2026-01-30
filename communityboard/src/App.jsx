@@ -1,24 +1,31 @@
+// src/App.jsx
 import { useState } from 'react'
 import './App.css';
-// This is the import that was "declared but never read"
 import GameCard from './components/GameCard'; 
+import games from './gameData'; 
 
 const App = () => {
+  console.log("My Data:", games);
   return (
     <div className="App">
       <h1>Miami Heat Schedule</h1>
       
-      {/* YOU MUST ADD THIS PART BACK IN: */}
-      <GameCard 
-        opponent="Chicago Bulls"
-        date="Sat, Jan 31"
-        time="8:00 PM"
-        location="Kaseya Center"
-        ticketLink="https://www.ticketmaster.com" 
-      />
+      <div className="card-container">
+        {games.map((game) => (
+          <GameCard 
+            key={game.id}
+            opponent={game.opponent}
+            date={game.date}
+            time={game.time}
+            location={game.location}
+            infolink={game.infolink} 
+            image={game.image}
+          />
+        ))}
+      </div>
       
     </div>
   )
 }
 
-export default App
+export default App;
